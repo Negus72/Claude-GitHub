@@ -10,9 +10,11 @@ Tienilo aggiornato: è la "memoria condivisa" del progetto.
 ## Regole per Claude
 - Rispondi sempre in italiano.
 - Ragiona passo passo e spiega cosa stai facendo.
-- Prima di iniziare: esegui `git pull` per avere l'ultima versione.
-- A fine lavoro: aggiorna la sezione "Stato attuale" qui sotto, poi fai commit e push.
-- Non lasciare modifiche non committate: l'altro PC non le vedrebbe.
+- Pull, commit e push sono automatici (hook in `.claude/settings.json`). Se all'avvio
+  ricevi un avviso di CONFLITTO o di sync non riuscita, segnalalo subito all'utente
+  e aiutalo a risolverlo prima di fare altro.
+- A fine lavoro: aggiorna la sezione "Stato attuale" qui sotto.
+- Non usare mai `git push --force`.
 
 ## Convenzioni
 - Messaggi di commit brevi e in italiano, al presente (es. "Aggiunge pagina contatti").
@@ -22,6 +24,7 @@ Tienilo aggiornato: è la "memoria condivisa" del progetto.
 ## Struttura del repository
 - `CLAUDE.md` — questo file (obiettivi, regole, stato).
 - `GUIDA-SYNC.md` — come lavorare su più PC senza perdere progressi.
+- `.claude/settings.json` e `.claude/hooks/` — sincronizzazione automatica con GitHub.
 - `README.md` — presentazione breve.
 
 ## Stato attuale

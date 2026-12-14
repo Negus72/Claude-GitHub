@@ -1,0 +1,2 @@
+# Gli script devono avere fine riga Unix anche su Windows
+*.sh text eol=lf
