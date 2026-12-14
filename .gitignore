@@ -1,0 +1,7 @@
+# Non sincronizzare: impostazioni personali di Claude su questo PC
+.claude/settings.local.json
+# Segreti e file di sistema
+.env
+.env.*
+.DS_Store
+Thumbs.db
