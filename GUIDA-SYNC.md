@@ -17,8 +17,8 @@ l'ultima versione all'inizio e la ricarica alla fine.
    ```
 4. Scarica il repository in una cartella a tua scelta:
    ```
-   git clone https://github.com/Negus72/Guida-Calude.git
-   cd Guida-Calude
+   git clone https://github.com/Negus72/Guida-Claude.git
+   cd Guida-Claude
    ```
 
 ## 2. Ogni volta che inizi a lavorare
