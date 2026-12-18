@@ -21,8 +21,8 @@ l'ultima versione all'inizio e la ricarica alla fine. Da questa versione
    così pull e push funzionano senza chiedere la password.
 4. Scarica il repository in una cartella a tua scelta:
    ```
-   git clone https://github.com/Negus72/Guida-Claude.git
-   cd Guida-Claude
+   git clone https://github.com/Negus72/Code-GitHub.git
+   cd Code-GitHub
    ```
 5. Avvia Claude **dentro quella cartella** (`claude`). La prima volta ti
    chiederà se ti fidi della cartella: rispondi di sì, altrimenti gli
@@ -67,7 +67,9 @@ singolo PC o contiene password.
 
 ## 3. A fine lavoro
 
-Chiedi a Claude di aggiornare la sezione "Stato attuale" di `CLAUDE.md`.
+Scrivi `/stato`: Claude aggiorna la sezione "Stato attuale" di `CLAUDE.md`
+e la invia subito su GitHub (puoi aggiungere note: `/stato finito il capitolo 2`).
+Per sincronizzare a mano in qualsiasi momento c'è `/sync`.
 Il salvataggio su GitHub avviene da solo.
 
 ## 4. Se qualcosa va storto

@@ -13,7 +13,7 @@ Tienilo aggiornato: è la "memoria condivisa" del progetto.
 - Pull, commit e push sono automatici (hook in `.claude/settings.json`). Se all'avvio
   ricevi un avviso di CONFLITTO o di sync non riuscita, segnalalo subito all'utente
   e aiutalo a risolverlo prima di fare altro.
-- A fine lavoro: aggiorna la sezione "Stato attuale" qui sotto.
+- A fine lavoro: aggiorna la sezione "Stato attuale" qui sotto (comando `/stato`).
 - Non usare mai `git push --force`.
 
 ## Convenzioni
@@ -25,6 +25,7 @@ Tienilo aggiornato: è la "memoria condivisa" del progetto.
 - `CLAUDE.md` — questo file (obiettivi, regole, stato).
 - `GUIDA-SYNC.md` — come lavorare su più PC senza perdere progressi.
 - `.claude/settings.json` e `.claude/hooks/` — sincronizzazione automatica con GitHub.
+- `.claude/commands/` — comandi `/stato` (aggiorna lo Stato attuale e lo invia) e `/sync` (sincronizza subito).
 - `README.md` — presentazione breve.
 
 ## Stato attuale
